@@ -6,62 +6,15 @@
     
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Clockenflap 2026">
+    <meta name="apple-mobile-web-app-title" content="Clockenflap">
     <meta name="theme-color" content="#E8757C">
     
-    <!-- Official Clockenflap Live Nation CDN Bookmark & Home Screen Icons -->
-    <link rel="icon" type="image/x-icon" href="https://www.clockenflap.com/favicon.ico">
+    <!-- Bookmark, Favicon & Home-Screen Icons (Official Clockenflap Assets + 2026 Palette SVG Fallback) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23E8757C'/%3E%3Crect x='10' y='10' width='160' height='160' rx='32' fill='none' stroke='%23164234' stroke-width='6'/%3E%3Cpath d='M122 65.5A40 40 0 1 0 122 114.5' fill='none' stroke='%23FFFFFF' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://networksites.livenationinternational.com/networksites/myigqxlv/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://networksites.livenationinternational.com/networksites/myigqxlv/favicon-16x16.png">
     <link rel="shortcut icon" href="https://networksites.livenationinternational.com/networksites/myigqxlv/favicon.ico">
-    <link rel="icon" type="image/svg+xml" href="https://networksites.livenationinternational.com/networksites/myigqxlv/logo-clockenflap-60px.svg">
-    <link rel="apple-touch-icon" sizes="180x180" id="apple-touch-icon" href="https://networksites.livenationinternational.com/networksites/myigqxlv/apple-touch-icon.png">
-
-    <script>
-        // Ensure iOS Safari Home Screen bookmarks always have a crisp 180x180 PNG emblem
-        // even if cross-origin apple-touch-icon paths differ or fail offline
-        (function initClockenflapBookmarkIcon() {
-            const touchLink = document.getElementById('apple-touch-icon');
-            if (!touchLink) return;
-
-            function generateFallbackPng() {
-                try {
-                    const size = 180;
-                    const canvas = document.createElement('canvas');
-                    canvas.width = size;
-                    canvas.height = size;
-                    const ctx = canvas.getContext('2d');
-                    if (!ctx) return;
-
-                    // 2026 Coral Rose background matching brand header
-                    ctx.fillStyle = '#E8757C';
-                    ctx.fillRect(0, 0, size, size);
-
-                    // Subtle inner framing ring in forest green
-                    ctx.strokeStyle = 'rgba(22, 66, 52, 0.18)';
-                    ctx.lineWidth = 4;
-                    ctx.strokeRect(10, 10, size - 20, size - 20);
-
-                    // Bold Clockenflap C emblem + 2026 badge
-                    ctx.fillStyle = '#FFFFFF';
-                    ctx.textAlign = 'center';
-                    ctx.textBaseline = 'middle';
-                    ctx.font = '800 92px Inter, -apple-system, BlinkMacSystemFont, sans-serif';
-                    ctx.fillText('C', size / 2, size / 2 - 12);
-
-                    ctx.fillStyle = '#164234';
-                    ctx.font = '800 22px Inter, -apple-system, BlinkMacSystemFont, sans-serif';
-                    ctx.fillText('2026', size / 2, size - 32);
-
-                    touchLink.href = canvas.toDataURL('image/png');
-                } catch (e) {
-                    // Keep primary CDN href if canvas generation is blocked
-                }
-            }
-
-            const probe = new Image();
-            probe.onerror = generateFallbackPng;
-            probe.src = touchLink.href;
-        })();
-    </script>
+    <link rel="apple-touch-icon" sizes="180x180" href="https://networksites.livenationinternational.com/networksites/myigqxlv/apple-touch-icon.png">
 
     <!-- Google Fonts: Inter & Noto Sans Hong Kong -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -738,10 +691,10 @@
         {d: "Fri", s: "Harbourflap Stage", a: "Malcolm Todd", t: "20:00-21:00"},
         {d: "Fri", s: "Harbourflap Stage", a: "keshi", t: "21:45-22:45"},
         {d: "Fri", s: "Orbit Stage", a: "晚安莉莉 Goodnight Lillie", t: "17:45-18:30"},
-        {d: "Fri", s: "Orbit Stage", a: "Sofi Tukker", t: "19:15-20:00"},
-        {d: "Fri", s: "Orbit Stage", a: "Kim Gordon", t: "21:00-22:15"},
+        {d: "Fri", s: "Orbit Stage", a: "Fazerdaze", t: "19:15-20:00"},
+        {d: "Fri", s: "Orbit Stage", a: "Sofi Tukker", t: "21:00-22:15"},
         {d: "Fri", s: "Park Stage", a: "Tomii", t: "18:00-18:45"},
-        {d: "Fri", s: "Park Stage", a: "Fazerdaze", t: "19:30-20:15"},
+        {d: "Fri", s: "Park Stage", a: "Gong Gong Gong", t: "19:45-20:30"},
         {d: "Fri", s: "Park Stage", a: "HE.R Soundsystem", t: "21:00-22:30"},
         {d: "Fri", s: "Robot Stage", a: "Enzyme", t: "17:00-18:30"},
         {d: "Fri", s: "Robot Stage", a: "Yong Yee", t: "18:30-19:30"},
